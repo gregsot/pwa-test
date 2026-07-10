@@ -1,0 +1,15 @@
+{
+  "name": "EmuGreek Test Games",
+  "short_name": "EmuGreek",
+  "start_url": "https://emugreek.blogspot.com/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://emugreek.blogspot.com/favicon.ico",
+      "sizes": "512x512",
+      "type": "image/x-icon"
+    }
+  ]
+}
